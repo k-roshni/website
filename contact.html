@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact – OMM CHANDI BHANDAR</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=Noto+Sans+Oriya:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="index.html">OMM CHANDI BHANDAR</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="pill line sm" href="contact.html#enquire">Enquire</a>
+  </div>
+</header>
+
+<main id="top">
+  <section id="enquire"><div class="wrap split">
+    <div class="formcard glass">
+      <h1>Send an enquiry</h1>
+      <p class="lede">Tell us what you are looking for and we will reply on WhatsApp.</p>
+      <form id="form" novalidate>
+        <label>Your name<input id="name" autocomplete="name" required></label>
+        <label>Phone number<input id="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+        <label>Interested in<select id="item"></select></label>
+        <label>Message (optional)<textarea id="note" placeholder="Occasion, budget, size, weight…"></textarea></label>
+        <button class="send" type="submit">Send on WhatsApp</button>
+        <div class="msg" id="msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="info" id="visit">
+      <h2>Visit the shop</h2>
+      <p class="lede">Come in, hold the pieces, and take your time.</p>
+      <img class="shopfront" src="images/shopfront.jpg" alt="Omm Chandi Bhandar shopfront with its teal lit signboard">
+      <dl>
+        <div><dt>Address</dt><dd>Ruchika Market, C-25, Baramunda Colony, Bhubaneswar</dd></div>
+        <div><dt>Hours</dt><dd>Please call the shop to confirm opening timings</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+919778511220">9778511220</a>, <a href="tel:+916372233518">6372233518</a></dd></div>
+      </dl>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© OMM CHANDI BHANDAR. Ruchika Market, C-25, Baramunda Colony, Bhubaneswar. Phone 9778511220, 6372233518.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
